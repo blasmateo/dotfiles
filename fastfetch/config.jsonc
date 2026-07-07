@@ -1,0 +1,74 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+      "type": "auto",
+      "source": "cachyos_small",
+      "position": "left", 
+      "width": 8,
+      "height": 8,
+      "padding": {
+          "top": 5,
+          "left": 2,
+          "right": 1
+      }
+  },
+  "display": {
+      "separator": "  ",
+      "color": {
+          "keys": "blue",    
+          "title": "green"     
+      },
+      "key": {
+          "width": "auto",
+          "type": "string"
+      },
+      "bar": {
+          "width": 10,       
+          "char": {
+              "elapsed": "■", 
+              "total": "-",    
+          },
+      },
+      "percent": {
+          "type": 9,
+          "color": {
+              "green": "green",
+              "yellow": "light_yellow",
+              "red": "light_red"
+          }
+      }
+  },
+  "modules": [
+    "title",
+    // SISTEMA OPERATIVO
+    {"type": "custom", "format": "┍─ SISTEMA ────────────────", "outputColor": "blue"},
+    {"type": "os", "key": "├╼󰌽 OS "},
+    {"type": "kernel", "key": "├╼󰒓 KER"},
+    {"type": "wm", "key": "├╼ WMA"},
+    {"type": "packages", "key": "├╼󰏗 PAC"},
+	{"type": "shell", "key": "├╼ SHE"},
+    {"type": "terminal", "key": "├╼ TEM"},
+    {"type": "terminalfont", "key": "├╼ TEF"},
+    {"type": "locale", "key": "├╼ LOC"},
+    {"type": "custom", "format": "┕──────────────────────────", "outputColor": "blue"},
+    // HARDWARE
+    {"type": "custom", "format": "┍─ HARDWARE ───────────────", "outputColor": "blue"},
+    {"type": "host", "key": "├╼ MBO"},
+    {"type": "cpu", "key": "├╼ CPU", "format": "{1} ({5}) @ {7}"},
+    {"type": "gpu", "key": "├╼ GPU", "format": "{2}"},
+    {"type": "memory", "key": "├╼ RAM"},
+    {"type": "swap", "key": "├╼󰯎 SWP"},
+    {"type": "disk", "key": "├╼  / ", "folders": "/", "format": "{1} / {2} ({3})"},
+    {"type": "disk", "key": "├╼ ACT", "folders": "/mnt/ACTIVOS", "format": "{1} / {2} ({3})"},
+    {"type": "disk", "key": "├╼ DEV", "folders": "/mnt/DEV", "format": "{1} / {2} ({3})"},
+    {"type": "display", "key": "├╼󰍺 DSP", "compactType": "original-with-refreshrate"},
+    {"type": "custom", "format": "┕──────────────────────────", "outputColor": "blue"},
+    // CONEXIÓN
+    {"type": "custom", "format": "┍─ CONEXIÓN ───────────────", "outputColor": "blue"},
+    {"type": "localip", "key": "├╼ LIP"},
+    {"type": "uptime", "key": "├╼󰔛 UPT"},
+    {"type": "custom", "format": "┕──────────────────────────", "outputColor": "blue"},
+    "break",
+    {"type": "colors", "symbol": "circle", "paddingLeft": 1}
+  ]
+}
